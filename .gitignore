@@ -221,3 +221,48 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Data: never commit datasets
+data/
+*.parquet
+*.csv
+*.duckdb
+*.duckdb.wal
+
+# Local services and Docker volumes
+volumes/
+minio-data/
+kafka-data/
+postgres-data/
+airflow/logs/
+airflow/*.db
+
+# Spark / Flink
+spark-warehouse/
+metastore_db/
+checkpoints/
+savepoints/
+
+# dbt
+dbt/target/
+dbt/dbt_packages/
+dbt/logs/
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+crash.log
+
+# Secrets and credentials
+.env
+.env.*
+!.env.example
+*.pem
+credentials*
+
+# macOS / editors
+.DS_Store
+.vscode/
+.idea/
