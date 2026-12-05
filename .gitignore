@@ -266,3 +266,5 @@ credentials*
 .DS_Store
 .vscode/
 .idea/
+
+JOURNAL.md
